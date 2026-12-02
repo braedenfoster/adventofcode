@@ -1,5 +1,13 @@
-# Object file
+# Roc build output: `roc build main.roc` writes an extensionless `main` binary
+main
 *.o
+*.obj
+*.dSYM/
+*.wasm
+*.exe
 
-# Ada Library Information
-*.ali
+# Advent of Code asks that puzzle inputs are not shared publicly
+input.txt
+input*.txt
+
+.DS_Store
